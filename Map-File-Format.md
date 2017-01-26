@@ -19,10 +19,10 @@ string|World name
 `int32`|Width
 `int16`|Number of [tiles](http://terraria.gamepedia.com/Tile_IDs) `467`
 `int16`|Number of [walls](http://terraria.gamepedia.com/Wall_IDs) `231`
-`int16`|??? `3`
-`int16`|??? `256`
-`int16`|??? `256`
-`int16`|??? `256`
+`int16`|Number of liquids? `3`
+`int16`|Number of sky shades? `256`
+`int16`|Number of dirt shades? `256`
+`int16`|Number of rock shades? `256`
 bit array|\<Tile ID count> bits (least significant first) indicating if there are multiple options for a tile ID. Zero-padded to BYTE alignment.
 bit array|\<Wall ID count> bits (least significant first) indicating if there are multiple options for a wall ID. Zero-padded to BYTE alignment.
 `int8[]`|For each tile ID with multiple options, in sequence, the number of options is recorded.
